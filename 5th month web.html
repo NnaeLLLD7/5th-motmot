@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Love Letter</title>
+  <style>
+    /* Reset some default styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Georgia', serif;
+      background: linear-gradient(135deg, #ffd6e8, #ffb3c6);
+      color: #5a1a2d;
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      background: #fff0f6;
+      padding: 2rem 3rem;
+      max-width: 600px;
+      width: 90%;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(250, 105, 180, 0.3);
+      text-align: center;
+      position: relative;
+    }
+
+    h1 {
+      font-size: 2.8rem;
+      margin-bottom: 0.5rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+
+    p {
+      font-size: 1.25rem;
+      line-height: 1.6;
+      margin: 1.5rem 0 2rem;
+      font-style: italic;
+    }
+
+    .signature {
+      font-weight: 600;
+      font-size: 1.1rem;
+      margin-top: 2rem;
+      border-top: 1px solid #f9c6d3;
+      padding-top: 1rem;
+      color: #a01f40;
+    }
+
+    /* Heart icon styling */
+    .heart {
+      position: absolute;
+      top: -20px;
+      right: -20px;
+      font-size: 3rem;
+      color: #ff4d6d;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% {
+        transform: scale(1);
+        opacity: 1;
+      }
+      50% {
+        transform: scale(1.2);
+        opacity: 0.7;
+      }
+    }
+
+    /* Falling hearts animation */
+    .falling-hearts {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    .heart-fall {
+      position: absolute;
+      font-size: 2rem;
+      color: #ff4d6d;
+      animation: fall linear infinite;
+      opacity: 0.8;
+    }
+
+    @keyframes fall {
+      0% {
+        transform: translateY(-100vh) rotate(0deg);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(100vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    /* Different animation durations for variety */
+    .heart-fall:nth-child(1) { animation-duration: 5s; left: 10%; }
+    .heart-fall:nth-child(2) { animation-duration: 7s; left: 20%; animation-delay: 1s; }
+    .heart-fall:nth-child(3) { animation-duration: 6s; left: 30%; animation-delay: 2s; }
+    .heart-fall:nth-child(4) { animation-duration: 8s; left: 40%; animation-delay: 0.5s; }
+    .heart-fall:nth-child(5) { animation-duration: 9s; left: 50%; animation-delay: 1.5s; }
+    .heart-fall:nth-child(6) { animation-duration: 6.5s; left: 60%; animation-delay: 3s; }
+    .heart-fall:nth-child(7) { animation-duration: 7.5s; left: 70%; animation-delay: 0.8s; }
+    .heart-fall:nth-child(8) { animation-duration: 8.5s; left: 80%; animation-delay: 2.5s; }
+    .heart-fall:nth-child(9) { animation-duration: 5.5s; left: 90%; animation-delay: 1.2s; }
+    .heart-fall:nth-child(10) { animation-duration: 10s; left: 15%; animation-delay: 4s; }
+
+    /* Smooth scrolling */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* Responsive typography */
+    @media (max-width: 480px) {
+      h1 {
+        font-size: 2rem;
+      }
+
+      p {
+        font-size: 1rem;
+      }
+
+      .container {
+        padding: 1.5rem 1.8rem;
+      }
+
+      .heart-fall {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="falling-hearts">
+    <div class="heart-fall">❤️</div>
+    <div class="heart-fall">💖</div>
+    <div class="heart-fall">💕</div>
+    <div class="heart-fall">💗</div>
+    <div class="heart-fall">💓</div>
+    <div class="heart-fall">💘</div>
+    <div class="heart-fall">💝</div>
+    <div class="heart-fall">💞</div>
+    <div class="heart-fall">💟</div>
+    <div class="heart-fall">❣️</div>
+  </div>
+  <div class="container">
+    <div class="heart">❤️</div>
+    <h1>My Dearest Love</h1>
+    <p>
+      Every moment I spend with you is like a beautiful dream come true. You
+      fill my heart with joy and my soul with endless love. I cherish you
+      more than words can say.
+    </p>
+    <p class="signature">Yours forever,</p>
+    <p class="signature">[Your Name]</p>
+  </div>
+</body>
+</html>
